@@ -17,13 +17,13 @@
 
 <br>
 
-<a href="https://github.com/[YOUR_USERNAME]">
+<a href="https://github.com/jibrishtroll">
   <img src="https://img.shields.io/github/followers/[YOUR_USERNAME]?label=Followers&style=for-the-badge&color=0c1c63&labelColor=0c1c63&logo=github&logoColor=white" alt="GitHub Followers">
 </a>
-<a href="https://github.com/[YOUR_USERNAME]?tab=repositories">
-  <img src="https://img.shields.io/github/stars/[YOUR_USERNAME]?affiliations=OWNER&style=for-the-badge&color=0c1c63&labelColor=0c1c63&logo=github&logoColor=white" alt="GitHub Stars">
+<a href="https://github.com/jibrishtroll?tab=repositories">
+  <img src="https://img.shields.io/github/stars/jibrishtroll?affiliations=OWNER&style=for-the-badge&color=0c1c63&labelColor=0c1c63&logo=github&logoColor=white" alt="GitHub Stars">
 </a>
-<img src="https://komarev.com/ghpvc/?username=[YOUR_USERNAME]&style=for-the-badge&color=0c1c63&label=PROFILE+VIEWS" alt="Profile Views">
+<img src="https://komarev.com/ghpvc/?username=jibrishtroll&style=for-the-badge&color=0c1c63&label=PROFILE+VIEWS" alt="Profile Views">
 
 <br><br>
 
@@ -51,12 +51,12 @@ I believe great software is built through **curiosity, consistency, creativity, 
     </td>
     <td width="35%" valign="middle" align="center">
 
-<img src="[YOUR_PROFILE_IMAGE_URL]" width="280" alt="[YOUR_NAME]">
+<img src="[YOUR_PROFILE_IMAGE_URL]" width="280" alt="troll">
 
 <br><br>
 
-<a href="https://github.com/[YOUR_USERNAME]">
-  <img src="https://img.shields.io/badge/GitHub-[YOUR_USERNAME]-0c1c63?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+<a href="https://github.com/jibrishtroll">
+  <img src="https://img.shields.io/badge/GitHub-jibrishtroll-0c1c63?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </a>
 
     </td>
@@ -71,7 +71,7 @@ I believe great software is built through **curiosity, consistency, creativity, 
 <p align="center">
 
 ### Languages
-<img src="https://skillicons.dev/icons?i=[LANGUAGE_1],[LANGUAGE_2],[LANGUAGE_3],[LANGUAGE_4],[LANGUAGE_5]&theme=dark" alt="Languages">
+<img src="https://skillicons.dev/icons?i=python,java,mysql,php,c++&theme=dark" alt="Languages">
 
 ### Frontend
 <img src="https://skillicons.dev/icons?i=[FRONTEND_1],[FRONTEND_2],[FRONTEND_3],[FRONTEND_4],[FRONTEND_5]&theme=dark" alt="Frontend">
